@@ -1,0 +1,124 @@
+
+*{
+    padding: 0;
+    margin: 0;
+   box-sizing: border-box;
+}
+body{
+    height:2500px;
+}
+.header{
+    height:100px;
+}
+.logo{
+    height:100px;
+  margin-left: 150px;
+}
+.list1{
+    float: right;
+    margin-right:200px;
+}
+.li{
+    list-style: none;
+}
+ .list1 li{
+display: inline-block;
+color: rgb(176, 111, 12);
+margin-top: 35px;
+margin-left:100px;
+font-size: 16px;
+text-transform: capitalize;
+ }
+ .iycon{
+    float:right;
+    font-size: 170%;
+   margin-top: 30px;
+ }
+ .parant{
+    width: 90%;
+    height:90vh;
+      background: url(../images/imgee1.jpg)  center /cover;  
+     margin-left: 70px; 
+ }
+.content{
+     width:350px;
+    color:black;
+top:40%;
+right:60%;
+
+position:absolute;
+}
+.content h2{
+    font-size: 60px;
+}
+.put{
+    text-transform: capitalize;
+    border:0;
+    margin-left: 15px; 
+    margin-top: 25px;
+   font-size: 15px;
+}
+.section2{
+    height: 20vh;
+     text-align: center;
+     margin-top: 40px;
+     font-size:50px;
+}
+.imgee{
+ height: 600px;
+      display: grid; 
+grid-template-columns: repeat(4 , 300px);
+gap: 10px;
+justify-content: center;
+grid-template-rows: repeat(1 ,190px);
+ margin: 5px 0;
+padding: 10px; 
+}
+
+.content2{
+  height: 230px;
+    width:650px;
+    padding: 15px;
+background-color: rgb(216, 199, 177);
+p{
+    font-size: 23px;
+}
+}
+.pjp-img1{
+  margin-left:370px;
+}
+.pjp-img2{
+  margin-left:300px;
+}
+.pjp-img2:hover{
+    transform: scale(1.1);
+}
+.pjp-img1:hover{
+     transform: scale(1.1);
+} 
+.continer{
+height: 100px;
+     display: grid; 
+grid-template-columns: repeat(5 , 300px);
+gap: 0px;
+ justify-content: center; 
+grid-template-rows: repeat(1 ,50px);
+ margin: 5px 0;
+padding: 5px;
+}
+.section3{
+    margin-top: 60px;
+    display: grid;
+    justify-content: center;
+    font-size: 30px;
+}
+.images  {
+    height:300px;
+     display: grid; 
+grid-template-columns: repeat(3,300px);
+gap:10px;
+ justify-content: center; 
+grid-template-rows: repeat(1 ,320px);
+ margin: 5px 0px;
+padding: 5px;
+} 
